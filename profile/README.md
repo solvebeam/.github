@@ -41,7 +41,7 @@ Deep expertise in the [Twinfield](https://www.twinfield.com/) API: OAuth 2.0 and
 | Project | Description |
 | --- | --- |
 | [twinfield-php](https://github.com/solvebeam/twinfield-php) | **SDK** — a modern PHP SDK for the Twinfield API, built on PSR standards. Documentation at [php.twinfield.solvebeam.com](https://php.twinfield.solvebeam.com/). |
-| [twinfield-js](https://github.com/solvebeam/twinfield-js) | **SDK** — a modern JavaScript SDK for the Twinfield API, built on web standards. Available on npm as [`@solvebeam/twinfield`](https://www.npmjs.com/package/@solvebeam/twinfield). |
+| [twinfield-js](https://github.com/solvebeam/twinfield-js) | **SDK** — a modern JavaScript SDK for the Twinfield API, built on web standards. Documentation at [js.twinfield.solvebeam.com](https://js.twinfield.solvebeam.com/). Available on npm as [`@solvebeam/twinfield`](https://www.npmjs.com/package/@solvebeam/twinfield). |
 | [twinfield-php-example](https://github.com/solvebeam/twinfield-php-example) | **Example** — a minimal PHP example of a Twinfield API connection, with the Twinfield PHP SDK and `twf login` (no client ID needed). |
 | [twinfield-oauth2-php](https://github.com/solvebeam/twinfield-oauth2-php) | Twinfield OAuth 2.0 / OpenID Connect provider for the PHP League's OAuth 2.0 Client. |
 | [twinfield-connect](https://github.com/solvebeam/twinfield-connect) | OAuth proxy that lets applications connect to Twinfield through SolveBeam's certified client, running as a Cloudflare Worker. |
